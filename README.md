@@ -13,3 +13,5 @@ Node.js, discord.js
 
 ## Running
 Git clone this repo, rename the **config_example.json** file to **config.json**, fill out the information and start it with `node index.js`.
+
+###### copyright MIT 2026-forever chiro41 on Discord and disitific on GitHub
